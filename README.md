@@ -14,28 +14,15 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-\<!-- =================================================
-&#x20;    NIHARIKA PRIYA | GITHUB DEVELOPER PROFILE
-&#x20;    Theme: Dark Developer Workspace
-&#x20;    Accent: Cyan
-&#x20;    Replace YOUR-USERNAME with your GitHub username.
-\================================================== -->
+ <div align="center">
 
-\<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1220,50:102A43,100:087E8B&height=180&section=header&text=Niharika%20Priya&fontSize=45&fontColor=FFFFFF&fontAlignY=40&desc=Backend%20Developer%20%7C%20Software%20Engineer&descSize=17&descAlignY=65" width="100%" />
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:0B1220,50:102A43,100:087E8B&height=180&section=header&text=Niharika%20Priya&fontSize=45&fontColor=FFFFFF&fontAlignY=40&desc=Backend%20Developer%20%7C%20Software%20Engineer&descSize=17&descAlignY=65](https://capsule-render.vercel.app/api?type=rect\&color=0:0B1220,50:102A43,100:087E8B\&height=180\&section=header\&text=Niharika%20Priya\&fontSize=45\&fontColor=FFFFFF\&fontAlignY=40\&desc=Backend%20Developer%20%7C%20Software%20Engineer\&descSize=17\&descAlignY=65)" width="100%" />
-
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+profile!;Python+%7C+Django+%7C+PHP+Developer;Building+Reliable+Software+Solutions;Turning+Ideas+Into+Working+Applications](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=17\&duration=3000\&pause=1000\&color=22D3EE\&center=true\&vCenter=true\&width=650\&lines=Welcome+to+my+GitHub+profile!;Python+%7C+Django+%7C+PHP+Developer;Building+Reliable+Software+Solutions;Turning+Ideas+Into+Working+Applications)" alt="Developer introduction" />
-
-\<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Python+%7C+Django+%7C+PHP+Developer;Building+Reliable+Software+Solutions;Backend+Development+%7C+Database+Management;Turning+Ideas+Into+Working+Applications" alt="Animated developer introduction" />
 
 **Building meaningful applications through code, logic and creativity.**
 
-
-\
-
-
-\</div>
+</div>
 
 ---
 
@@ -43,44 +30,42 @@ Here are some ideas to get you started:
 
 Hello! I'm **Niharika Priya**, a Backend Developer with professional experience in developing and maintaining web applications.
 
-My core experience revolves around Python, Django, PHP and relational database management. I enjoy designing application workflows, developing backend functionality, solving technical challenges and building software solutions for real-world business requirements.
+My core expertise includes Python, Django, PHP and relational database management. I enjoy designing application workflows, developing backend functionality, solving technical challenges and creating software solutions for real-world business requirements.
 
-I believe good software is not just about writing code — it's about creating reliable solutions that make work easier.
+- 💻 Backend and web application development.
+- 🐍 Python and Django development.
+- 🌐 PHP-based web applications.
+- 🗄️ Database design and management.
+- ⚙️ Application maintenance, debugging and troubleshooting.
+- 🚀 Continuous learning and software improvement.
 
-- Experienced in backend and web application development.
-- Professional experience with Python and Django.
-- Worked on PHP-based government applications.
-- Database design, maintenance and management.
-- Experience with business and municipal software solutions.
-- Passionate about continuous learning and improvement.
+---
 
 ## `02` / Technical Expertise
 
-### Programming Languages
+**Programming Languages**
 
+![Python](https://img.shields.io/badge/Python-0B1220?style=for-the-badge&logo=python&logoColor=22D3EE)
+![PHP](https://img.shields.io/badge/PHP-0B1220?style=for-the-badge&logo=php&logoColor=22D3EE)
+![C](https://img.shields.io/badge/C-0B1220?style=for-the-badge&logo=c&logoColor=22D3EE)
 
+**Frameworks & Web Technologies**
 
-\
+![Django](https://img.shields.io/badge/Django-0B1220?style=for-the-badge&logo=django&logoColor=22D3EE)
+![HTML5](https://img.shields.io/badge/HTML5-0B1220?style=for-the-badge&logo=html5&logoColor=22D3EE)
+![.NET](https://img.shields.io/badge/.NET-0B1220?style=for-the-badge&logo=dotnet&logoColor=22D3EE)
 
+**Databases**
 
-### Frameworks & Web Technologies
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0B1220?style=for-the-badge&logo=postgresql&logoColor=22D3EE)
+![MySQL](https://img.shields.io/badge/MySQL-0B1220?style=for-the-badge&logo=mysql&logoColor=22D3EE)
+![SQL Server](https://img.shields.io/badge/SQL_Server-0B1220?style=for-the-badge&logo=microsoftsqlserver&logoColor=22D3EE)
 
+**Core Areas**
 
+`Backend Development` `RESTful Application Workflows` `Database Management` `Debugging` `Responsive Web Applications`
 
-\
-
-
-### Databases
-
-
-\
-
-
-### Development Tools
-
-
-\
-
+---
 
 ## `03` / Professional Experience
 
@@ -90,96 +75,90 @@ I believe good software is not just about writing code — it's about creating r
 
 `May 2019 – January 2025`
 
-Worked on the development, maintenance and improvement of web-based software applications.
+Worked on developing, maintaining and improving web-based software applications.
 
-**Key Responsibilities & Contributions**
+**Key Contributions**
 
-- Developed two complete software applications using Python, Django and PostgreSQL.
-- Maintained and extended existing Django-based applications.
+- Developed two complete applications using Python, Django and PostgreSQL.
+- Maintained and extended existing Django applications.
 - Worked on PHP-based government web applications.
 - Developed dynamic websites using PHP and PostgreSQL.
-- Designed databases according to software workflows and requirements.
-- Implemented application fixes based on client requirements.
-- Performed monitoring, maintenance and reporting.
-- Participated in improving software delivery processes.
-- Supported testing, troubleshooting and software maintenance.
+- Designed and maintained databases and backups.
+- Implemented fixes based on client requirements.
+- Performed application monitoring, maintenance and reporting.
+- Contributed to testing, troubleshooting and software delivery improvements.
+
+---
 
 ## `04` / Featured Projects
 
 ### 01. E-Office Management System
 
-\<sub>PYTHON · DJANGO · POSTGRESQL\</sub>
+`PYTHON` · `DJANGO` · `POSTGRESQL`
 
-An integrated office management software package designed to manage different organizational activities through multiple modules.
+An integrated office management platform designed to manage organizational activities through multiple modules.
 
 **Major Modules**
+- HRMS — Human Resource Management
+- DMS — Document Management System
+- User Portal
+- Accounts, Inventory and Sales
+- Loan and Billing Management
+- Manpower Management
+- Vendor Portal
+- Tour & Travel
+- System Management and Webmail
 
-- HRMS – Employee and HR management.
-- DMS – Document Management System.
-- User Portal – Employee and management interaction.
-- Accounts, Inventory and Sales.
-- Loan and Billing Management.
-- Manpower Management.
-- Vendor Portal.
-- Tour & Travel.
-- System Management and Webmail.
-
-**Key Features:** Modular workflows, user credentials, role-based permissions and menu-level access control.
+**Key Features:** Modular workflows, role-based permissions and menu-level access control.
 
 ---
 
-### 02. Leemans – Car Dealership Management
+### 02. Leemans — Car Dealership Management
 
-\<sub>PYTHON · DJANGO · POSTGRESQL\</sub>
+`PYTHON` · `DJANGO` · `POSTGRESQL`
 
-A car dealership management application developed for clients in Egypt to simplify vehicle sales and customer management activities.
+A car dealership management application developed for a client in Egypt to simplify vehicle sales and customer management.
 
 **Major Functionalities**
-
 - Customer details and car requirements.
-- Customer activity tracking related to vehicle purchases.
-- User details and user-type permissions.
+- Customer activity tracking.
+- User types and permission management.
 - Car record import and export.
-- User communication and chatting.
+- Chat and communication functionality.
 - Billing and reporting.
-
-**Goal:** Simplify complex dealership operations through an organized software platform.
 
 ---
 
 ### 03. Nanded Municipal Corporation
 
-\<sub>PYTHON · DJANGO · PHP · POSTGRESQL\</sub>
+`PYTHON` · `DJANGO` · `PHP` · `POSTGRESQL`
 
-A municipal software application containing multiple administrative and public-service modules.
+A municipal application supporting multiple administrative and public-service modules.
 
 **Major Modules**
-
-- Property Management.
-- Water Management.
-- Trade and Marriage Registration.
-- Library Management.
-- Accounts and Inventory.
-- Miscellaneous Services.
-- System Management.
+- Property Management
+- Water Management
+- Trade and Marriage Registration
+- Library Management
+- Accounts and Inventory
+- Miscellaneous Services
+- System Management
 
 **Key Features**
-
 - PHP-based dynamic website.
-- Dynamic menu, submenu, pages and URL management.
+- Dynamic menu, submenu, page and URL management.
 - PDF management through the admin panel.
-- Integration with Django applications for services such as property search and marriage certificate details.
+- Integration with Django-based services.
 
 ---
 
 ### 04. Solid Waste Management System
 
-\<sub>CORE PHP · SQL SERVER\</sub>
+`CORE PHP` · `SQL SERVER`
 
-A municipal waste-charge collection application developed for multiple Urban Local Bodies (ULBs).
+A waste-charge collection application developed for multiple Urban Local Bodies (ULBs).
 
 **Major Functionalities**
-
 - ULB and zone-wise administration.
 - Waste charge collection management.
 - Tax collector panel.
@@ -192,34 +171,41 @@ A municipal waste-charge collection application developed for multiple Urban Loc
 
 ## `05` / Education
 
-| Qualification | Institution                        | Year      |
-| ------------- | ---------------------------------- | --------- |
-| MCA           | Marwari College, Ranchi University | 2019–2022 |
-| BCA           | CCS College, VKSU Ara              | 2015–2018 |
+| Qualification | Institution | Year |
+|---|---|---|
+| MCA | Marwari College, Ranchi University | 2019–2022 |
+| BCA | CCS College, VKSU Ara | 2015–2018 |
+
+---
 
 ## `06` / GitHub Analytics
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/YOUR-USERNAME](https://github.com/YOUR-USERNAME)"> \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub statistics" /> \</a>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
 
-\<a href="[https://github.com/YOUR-USERNAME](https://github.com/YOUR-USERNAME)"> \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most used languages" /> \</a>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 
-\<img src="[https://github-readme-streak-stats.herokuapp.com/?user=YOUR-USERNAME&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=YOUR-USERNAME\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR-USERNAME&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
-\</div>
+</div>
+
+---
 
 ## `07` / Developer Mindset
 
-\<div align="center">
+<div align="center">
 
 ```python
 class Developer:
     def __init__(self):
         self.name = "Niharika Priya"
-        self.focus = ["Backend Development",
-                      "Problem Solving",
-                      "Software Engineering"]
+        self.role = "Backend Developer"
+        self.focus = [
+            "Backend Development",
+            "Problem Solving",
+            "Software Engineering"
+        ]
 
     def philosophy(self):
         return "Learn continuously. Build intelligently."
@@ -229,16 +215,16 @@ class Developer:
 
 *Every application begins with an idea and becomes valuable through thoughtful development.*
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### Thanks for visiting my profile!
 
 **Let's connect, collaborate and build something meaningful.**
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:087E8B,50:102A43,100:0B1220&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:087E8B,50:102A43,100:0B1220\&height=110\&section=footer)" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:087E8B,50:102A43,100:0B1220&height=110&section=footer" width="100%" />
 
-\</div>
+</div>
