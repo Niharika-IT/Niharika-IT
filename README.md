@@ -180,21 +180,17 @@ A waste-charge collection application developed for multiple Urban Local Bodies 
 
 ## `06` / GitHub Analytics
 
-## `06` / GitHub Analytics
-
 <div align="center">
 
-<a href="https://github.com/Niharika-IT">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Niharika-IT&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
-</a>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Niharika-IT&theme=tokyonight" width="95%" alt="GitHub Profile Summary"/>
 
-<a href="https://github.com/Niharika-IT">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Niharika-IT&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</a>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Niharika-IT&theme=tokyonight" height="165" alt="GitHub Stats"/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Niharika-IT&theme=tokyonight" height="165" alt="Most Used Languages"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=Niharika-IT&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+<img src="https://streak-stats.demolab.com?user=Niharika-IT&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
 </div>
 
