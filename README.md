@@ -182,11 +182,11 @@ A waste-charge collection application developed for multiple Urban Local Bodies 
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Niharik-IT&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Niharika-IT&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?Niharik-IT=YOUR-USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?Niharika-IT=Niharika-IT&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Niharik-IT&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Niharika-IT&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
 </div>
 
